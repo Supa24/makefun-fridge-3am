@@ -1,6 +1,6 @@
 // One Image: The Fridge at 3 A.M. — make.fun entry.
-// Copies the bundled 1024x1024 PNG (inside of a fridge at 3 a.m., the food
-// living its secret night life) to /output/entry.png.
+// Copies the bundled 1024x1024 PNG (393 KB, under the 1 MiB gate) of the
+// inside of a fridge at 3 a.m. to /output/entry.png.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
